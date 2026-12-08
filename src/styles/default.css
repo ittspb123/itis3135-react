@@ -1,0 +1,519 @@
+:root {
+  --river: #123f4a;
+  --river-deep: #0c2c35;
+  --sand: #f7f3e8;
+  --sand-warm: #efe7d5;
+  --ink: #22282b;
+  --muted: #55666c;
+  --clay: #c97b3c;
+  --clay-light: #eba972;
+  --link: #8a4b14;
+  --link-hover: #62350e;
+}
+ 
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--sand);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+ 
+/* Shared header */
+ 
+header {
+  background: var(--river);
+  color: var(--sand);
+  padding: 2rem 1.5rem 1.25rem;
+  text-align: center;
+  border-bottom: 5px solid var(--clay);
+}
+ 
+header img {
+  display: block;
+  margin: 0 auto;
+}
+ 
+h1 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.35rem, 4vw, 2.1rem);
+  margin: 0.5rem 0 0.35rem;
+  color: var(--sand);
+}
+ 
+header p {
+  margin: 0 auto;
+  color: var(--sand-warm);
+  font-size: 0.98rem;
+}
+ 
+/* Primary navigation */
+ 
+nav {
+  font-family: "Outfit", sans-serif;
+  margin-top: 1rem;
+}
+ 
+header nav a,
+header nav a:visited {
+  color: var(--sand);
+  margin: 0 0.15rem;
+}
+ 
+header nav a:hover,
+header nav a:focus {
+  color: var(--clay-light);
+}
+ 
+/* Secondary navigation */
+ 
+header .secondary-nav {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--sand-warm);
+  font-size: 0.85rem;
+}
+ 
+header .secondary-nav a,
+header .secondary-nav a:visited {
+  color: var(--sand-warm);
+}
+ 
+header .secondary-nav a:hover,
+header .secondary-nav a:focus {
+  color: var(--clay-light);
+}
+ 
+/* Main content */
+ 
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.25rem 1.5rem 1rem;
+}
+ 
+h2 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: var(--river);
+  margin-top: 0;
+  border-bottom: 2px solid var(--sand-warm);
+  padding-bottom: 0.4rem;
+}
+ 
+/* Introduction display name: retained for the existing introduction page. */
+ 
+h6 {
+  text-align: center;
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(0.85rem, 3.5vw, 1.5rem);
+  font-weight: 600;
+  color: var(--river);
+  white-space: nowrap;
+  margin: 1rem 0;
+}
+ 
+p {
+  max-width: 40rem;
+}
+ 
+ul,
+ol {
+  padding-left: 1.3rem;
+}
+ 
+li {
+  margin-bottom: 0.45rem;
+}
+ 
+/* Images and captions */
+ 
+figure {
+  margin: 1.75rem auto;
+  text-align: center;
+}
+ 
+figure img {
+  max-width: 260px;
+  width: 100%;
+  height: auto;
+  border: 4px solid var(--sand-warm);
+  border-radius: 3px;
+}
+ 
+figcaption {
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-top: 0.5rem;
+}
+ 
+blockquote {
+  text-align: center;
+  font-style: italic;
+  color: var(--river);
+  margin: 2rem auto;
+  max-width: 34rem;
+}
+ 
+/* Main-content links */
+ 
+main a,
+main a:visited {
+  color: var(--link);
+  text-decoration: underline;
+}
+ 
+main a:hover,
+main a:focus {
+  color: var(--link-hover);
+}
+ 
+/* Shared footer */
+ 
+footer {
+  background: var(--river-deep);
+  color: var(--sand-warm);
+  font-family: "Outfit", sans-serif;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 1.75rem 1.5rem 2rem;
+  margin-top: 2.5rem;
+}
+ 
+footer a,
+footer a:visited {
+  color: var(--sand);
+}
+ 
+footer a:hover,
+footer a:focus {
+  color: var(--clay-light);
+}
+ 
+footer p {
+  max-width: 44rem;
+  margin: 0.6rem auto 0;
+}
+ 
+/* Section subheadings */
+ 
+h3 {
+  font-family: "Outfit", sans-serif;
+  font-weight: 500;
+  font-size: 1.2rem;
+  color: var(--river);
+  margin-top: 0.75rem;
+  margin-bottom: 0.4rem;
+}
+ 
+/* Visible keyboard focus */
+ 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+.table-scroll:focus-visible {
+  outline: 3px solid var(--river);
+  outline-offset: 4px;
+}
+ 
+header a:focus-visible,
+footer a:focus-visible {
+  outline-color: var(--sand);
+}
+ 
+/* Workshop survey */
+ 
+fieldset {
+  border: 2px solid var(--river);
+  margin: 1rem 0;
+  padding: 1rem;
+  min-width: 0;
+}
+ 
+legend {
+  font-weight: 600;
+  padding: 0 0.4rem;
+}
+ 
+label {
+  display: block;
+  margin: 0.65rem 0 0.25rem;
+}
+ 
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+ 
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  padding: 0.55rem;
+  border: 2px solid var(--river);
+  border-radius: 0.2rem;
+  color: var(--ink);
+  background: #fffdf7;
+}
+ 
+textarea {
+  resize: vertical;
+}
+ 
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+}
+ 
+.choice input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--river);
+}
+ 
+/* Buttons and product call to action */
+ 
+button,
+main .button-link,
+main .button-link:visited {
+  display: inline-block;
+  border: 2px solid var(--river);
+  border-radius: 0.25rem;
+  padding: 0.65rem 0.85rem;
+  margin: 0.3rem 0.3rem 0.3rem 0;
+  background: var(--river);
+  color: var(--sand);
+  cursor: pointer;
+}
+ 
+button:hover,
+main .button-link:hover {
+  background: var(--river-deep);
+}
+ 
+/* Generated code text areas on the introduction form.
+   #generated-output is the container JavaScript fills with the
+   HTML, JSON, and XML code. Monospace keeps the indentation lined up,
+   and nowrap keeps each line of code on one line. */
+
+#generated-output textarea {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+/* Inventory table */
+ 
+.table-scroll {
+  overflow-x: auto;
+}
+ 
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fffdf7;
+}
+ 
+caption {
+  font-weight: 600;
+  text-align: left;
+  padding-bottom: 0.75rem;
+}
+ 
+th,
+td {
+  text-align: left;
+  border: 1px solid var(--river);
+  padding: 0.65rem;
+}
+ 
+thead {
+  background: var(--river);
+  color: var(--sand);
+}
+ 
+tbody tr:nth-child(even) {
+  background: var(--sand-warm);
+}
+ 
+main section {
+  margin-top: 1.75rem;
+  scroll-margin-top: 1rem;
+}
+ 
+/* Class Yearbook page (yearbook.html) */
+
+/* The yearbook class widens main on this page only, so the classmate
+   cards can sit side by side instead of in one narrow column. */
+main.yearbook {
+  max-width: 72rem;
+}
+
+/* The yearbook-controls class puts the search box and sort menu side by
+   side, wrapping onto two lines on narrow screens. */
+.yearbook-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-family: "Outfit", sans-serif;
+}
+
+.yearbook-controls label {
+  flex: 1 1 16rem;
+}
+
+#yearbook-status {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* #spotlight-card keeps the featured card from stretching across the page */
+#spotlight-card {
+  max-width: 24rem;
+}
+
+/* #yearbook-grid lays the cards out in as many columns as fit */
+#yearbook-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.25rem;
+}
+
+/* Each classmate card, styled like a yearbook photo page */
+.classmate-card {
+  background: #fffdf7;
+  border: 2px solid var(--sand-warm);
+  border-top: 5px solid var(--clay);
+  border-radius: 0.3rem;
+  padding: 1rem 1.1rem 0.5rem;
+  text-align: center;
+}
+
+.classmate-card figure {
+  margin: 0.25rem auto 0.75rem;
+}
+
+.classmate-card figure img {
+  max-width: 180px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.classmate-card h4 {
+  margin: 0.25rem 0;
+  font-size: 1.15rem;
+}
+
+.classmate-card blockquote {
+  margin: 0.9rem 0;
+  font-size: 0.95rem;
+}
+
+.classmate-card p {
+  margin: 0.35rem 0;
+}
+
+/* The initials class is the stand-in circle for classmates without a photo */
+.initials {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 4px solid var(--sand-warm);
+  background: var(--river);
+  color: var(--sand);
+  font-family: "Outfit", sans-serif;
+  font-size: 3.5rem;
+  line-height: 172px;
+}
+
+/* The mascot class is the "~ Patient Beaver" line under each name */
+.mascot {
+  font-family: "Outfit", sans-serif;
+  color: var(--clay);
+  font-weight: 600;
+}
+
+/* The added class is the small "Added Dec 7, 2026" line */
+.added {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Small screens */
+ 
+@media (max-width: 480px) {
+  main {
+    padding: 1.75rem 1.15rem 1rem;
+  }
+ 
+  nav {
+    line-height: 2.1;
+  }
+ 
+  footer {
+    font-size: 0.85rem;
+  }
+ 
+  fieldset {
+    padding: 0.75rem;
+  }
+ 
+  th,
+  td {
+    padding: 0.45rem;
+  }
+}
+/* Pictures page (pictures.html) */
+ 
+/* Plain h4 (not qualified) for the article headings on the Pictures page */
+h4 {
+  font-family: "Outfit", sans-serif;
+  color: var(--river);
+  margin: 1.75rem 0 0.5rem;
+}
+ 
+/* The image-lab class undoes the 260px figure cap above,
+   so the inline CSS sizes on the Pictures page show exactly as written. */
+.image-lab figure img {
+  max-width: none;
+  width: auto;
+  height: auto;
+}
+ 
+/* The figure-row class lets a row of comparison images spread wider than
+   the text column and sit side by side, wrapping on smaller screens. */
+.figure-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  align-items: flex-start;
+  width: min(75rem, 95vw);
+  margin-left: calc(50% - min(37.5rem, 47.5vw));
+}
+ 
+/* Each figure in a row is only as wide as its image, so captions wrap under it */
+.figure-row figure {
+  margin: 0.5rem 0;
+  width: min-content;
+}

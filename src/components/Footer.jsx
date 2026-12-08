@@ -1,0 +1,35 @@
+export default function Footer() {
+  return (
+    <footer>
+      <nav aria-label="Profile links">
+        <a href="https://webpages.charlotte.edu/pbikusa/">CLT Web</a> |{" "}
+        <a href="https://ittspb123.github.io/">GitHub.io</a> |{" "}
+        <a href="https://github.com/ittspb123">GitHub</a> |{" "}
+        <a href="https://ittspb123.github.io/itis3135/">Course.io</a> |{" "}
+        <a href="https://www.freecodecamp.org/ittsprecious">freeCodeCamp</a> |{" "}
+        <a href="https://www.codecademy.com/profiles/itsPreciousB">Codecademy</a> |{" "}
+        <a href="https://www.linkedin.com/in/pbikusa/">LinkedIn</a>
+      </nav>
+
+      <p>
+        Designed by{" "}
+        <a href="https://ittspb123.github.io/itis3135/bikusastudio.co/">Bikusa Studio</a>{" "}
+        &copy;2026
+      </p>
+
+      <p>
+        Certified in{" "}
+        <a href="https://www.freecodecamp.org/certification/ittsprecious/responsive-web-design-v9">
+          Responsive Web Design
+        </a>
+      </p>
+
+      <p>
+        {/* The space inside this link matches the course site, where the
+            underline runs one space past "Validation" */}
+        <a href="https://validator.w3.org/check?uri=referer">HTML Validation </a>|{" "}
+        <a href="https://jigsaw.w3.org/css-validator/check/referer">CSS Validation</a>
+      </p>
+    </footer>
+  );
+}
